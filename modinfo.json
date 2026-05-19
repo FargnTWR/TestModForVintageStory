@@ -1,0 +1,15 @@
+{
+    "type": "Content",
+    "modid": "myfirstmod",
+    "name": "MyFirstMod",
+    "side": "universal",
+    "authors": ["Fargn"],
+    "contributors": [
+        "Exuriel"
+    ],
+    "description": "it is test",
+    "version": "1.0.0",
+    "dependencies": {
+        "game": "1.22.2"
+    }
+}
