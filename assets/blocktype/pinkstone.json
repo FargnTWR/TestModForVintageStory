@@ -1,0 +1,35 @@
+{
+  "code": "pinkstone",
+  "class": "Block",
+  "entityClass": "BlockEntity",
+  "blockmaterial": "Stone",
+  "creativeinventory": {
+    "general": ["*"]
+  },
+  "shape": {
+    "base": "block/basic"
+  },
+  "drawtype": "Cube",
+  "textures": {
+    "all": { "base": "block/pinkstone" }
+  },
+  "resistance": 3.5,
+  "hardness": 2.0,
+  "sounds": {
+    "place": "game:block/stone",
+    "break": "game:block/stone",
+    "hit": "game:block/stone",
+    "walk": "game:walk/stone"
+  },
+  "lightAbsorption": 0,
+  "opacity": 255,
+  "materialDensity": 2000,
+  "combustibleProps": null,
+  "drops": [
+    {
+      "type": "block",
+      "code": "myfirstmod:pinkstone",
+      "quantity": { "avg": 1 }
+    }
+  ]
+}
